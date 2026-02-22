@@ -1,0 +1,13 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "699b678fefd91aca1f09f691",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": "string"
+  },
+  "sample_response": {
+    "message": "Hello! How can I help you today?"
+  }
+}
