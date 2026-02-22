@@ -14,7 +14,7 @@ import { IoSend } from 'react-icons/io5'
 
 // ---- Constants ----
 const CHAT_AGENT_ID = '699b678fefd91aca1f09f691'
-const STORAGE_KEY = 'simplchat_conversations'
+const STORAGE_KEY = 'megachat_conversations'
 
 const STARTER_PROMPTS = [
   'What can you help me with?',
@@ -375,7 +375,7 @@ function SidebarInner({
   return (
     <div className="flex flex-col h-full">
       <div className="flex items-center justify-between px-4 py-4">
-        <h1 className="text-lg font-semibold tracking-tight text-foreground" style={{ letterSpacing: '-0.01em' }}>SimplChat</h1>
+        <h1 className="text-lg font-semibold tracking-tight text-foreground" style={{ letterSpacing: '-0.01em' }}>MegaChat</h1>
         <Button variant="ghost" size="icon" onClick={onNewChat} aria-label="New chat" className="h-8 w-8">
           <HiPlus className="w-4 h-4" />
         </Button>
